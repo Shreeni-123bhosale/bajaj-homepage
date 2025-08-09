@@ -1,0 +1,306 @@
+/* =========================
+   GLOBAL STYLES
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: #f9f9f9;
+    scroll-behavior: smooth;
+}
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* =========================
+   HEADER
+========================= */
+ .header {
+    background: #fff;
+ 
+    padding: 10px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1); 
+    position: sticky; 
+    top: 0;
+    z-index: 1000;  
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: fadeIn 1s ease-in-out;
+} 
+
+.logo {
+    width: 100px;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+.nav-links a:hover {
+    color: #ff6b00;
+}
+.menu-icon {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+    position: relative;
+    background: url('https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover; 
+    height: 90vh;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #973636;
+    overflow: hidden;
+}
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+.hero-content {
+    position: relative;
+    z-index: 2;
+    animation: fadeIn 1.2s ease-in-out;
+}
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+.hero-content span {
+    color: #ff6b00;
+}
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    animation: slideUp 1.4s ease-in-out;
+}
+.btn-primary {
+    background: #ff6b00;
+    color: #fff;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    display: inline-block;
+    transition: background 0.3s ease, transform 0.3s ease;
+    animation: fadeIn 1.6s ease-in-out;
+}
+.btn-primary:hover {
+    background: #e55b00;
+    transform: translateY(-3px);
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+.about {
+    text-align: center;
+    padding: 70px 0;
+    background: #fff;
+    animation: fadeIn 1.2s ease-in-out;
+}
+.about h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+.about p {
+    font-size: 1.1rem;
+    color: #666;
+    max-width: 700px;
+    margin: auto;
+    animation: slideUp 1.3s ease-in-out;
+}
+
+/* =========================
+   COMPANIES SECTION
+========================= */
+.companies {
+    padding: 70px 0;
+    background: #f2f2f2;
+    text-align: center;
+    animation: fadeIn 1.2s ease-in-out;
+}
+.companies h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+.company-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+.card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    opacity: 0;
+    animation: fadeIn 1.5s ease-in-out forwards;
+}
+.card:nth-child(1) { animation-delay: 0.2s; }
+.card:nth-child(2) { animation-delay: 0.4s; }
+.card:nth-child(3) { animation-delay: 0.6s; }
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+.card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+/* =========================
+   CSR SECTION
+========================= */
+.csr {
+    text-align: center;
+    padding: 70px 0;
+    background: #fff;
+    animation: fadeIn 1.2s ease-in-out;
+}
+.csr h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+.csr p {
+    font-size: 1.1rem;
+    color: #666;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+.contact {
+    background: #f2f2f2;
+    text-align: center;
+    padding: 70px 0;
+    animation: fadeIn 1.2s ease-in-out;
+}
+.contact h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+.contact-form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    animation: slideUp 1.3s ease-in-out;
+}
+.contact-form input, 
+.contact-form textarea {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    resize: none;
+}
+.contact-form input:focus, 
+.contact-form textarea:focus {
+    border-color: #ff6b00;
+}
+.contact-form button {
+    padding: 12px;
+    border: none;
+    background: #ff6b00;
+    color: #fff;
+    font-size: 1.1rem;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+.contact-form button:hover {
+    background: #e55b00;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 0.9rem;
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        right: 20px;
+        background: #fff;
+        width: 200px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        padding: 15px;
+    }
+    .nav-links.active {
+        display: flex;
+    }
+    .menu-icon {
+        display: block;
+        color: #333;
+    }
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+    .hero-content p {
+        font-size: 1rem;
+    }
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bajaj Group</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+</head>
+<body>
+   <header class="header container"> 
+    
+    <img src="bajaj-logo.png" alt="Bajaj Logo" class="logo" />
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#companies">Companies</a></li>
+        <li><a href="#csr">CSR</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-icon">&#9776;</div>
+    </nav>
+  </header>
+
+  <section id="hero" class="hero" data-aos="fade-in">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Welcome to <span>Bajaj Group</span></h1>
+      <p>Building Trust and Excellence for Over 90 Years</p>
+      <a href="#about" class="btn-primary">Learn More</a>
+    </div>
+  </section>
+
+  <section id="about" class="about container" data-aos="fade-up">
+    <h2>About Bajaj Group</h2>
+    <p>Bajaj Group is a leading Indian business conglomerate across automobiles, finance, electricals, and more.</p>
+  </section>
+
+  <section id="companies" class="companies container" data-aos="fade-up">
+    <h2>Our Companies</h2>
+    <div class="company-grid">
+      <div class="card" data-aos="zoom-in"><img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" alt="baj"><h3>Bajaj Auto</h3></div>
+      <div class="card" data-aos="zoom-in" data-aos-delay="200"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt=""><h3>Bajaj Finserv</h3></div>
+      <div class="card" data-aos="zoom-in" data-aos-delay="400"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt=""><h3>Bajaj Electricals</h3></div>
+    </div>
+  </section>
+
+  <section id="csr" class="csr container" data-aos="fade-up">
+    <h2>Corporate Social Responsibility</h2>
+    <p>We focus on education, healthcare, and sustainable development to uplift communities.</p>
+  </section>
+
+  <section id="contact" class="contact container" data-aos="fade-up">
+    <h2>Contact Us</h2>
+    <form action="contact.php" method="POST" class="contact-form">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn-primary">Send Message</button>
+    </form>
+    <p id="success-msg"></p>
+  </section>
+
+  <footer class="footer container">
+    <p>&copy; 2025 Bajaj Group. All rights reserved.</p>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+  <script>AOS.init({ duration: 1000, once: true });</script>
+</body>
+</html>
